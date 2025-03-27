@@ -1,0 +1,47 @@
+## Home
+
+On the homepage you can see if the MiR100 is connected:
+	![MiR Connected](Images/MiRHomeConnected.jpg)
+Or if it is not connected: 
+![MiR is not connected](Images/MiRHomeDisconnected.jpg)
+On the bottom you can see the bottombar.
+
+## Bottombar
+On the bottombar there are five buttons:
+- [Home (which we've already seen)](##Home)
+- [Controller](##Controller)
+- [Missions](##Missions)
+- [Maps](##Maps)
+- MIR
+We will analyse all of these components.
+
+## Controller
+On this page you can control the MiR100 via a joystick on the app or you can use a physical joystick connect using bluetooth to the device you're using.
+(We need to add the image)
+
+## Missions
+On this page you can see all the missions, add a missions to the missions queue and create a mission on the MiR.
+![MiR Missions](Images/MiRMissions.jpg)
+The mission card has three elements:
+- the title
+- the mission id
+- the button to add to the mission queue
+
+![Mission Card](Images/MiRMissionCard.jpg)
+
+
+## Maps
+On this page you can see the current map, a list of all the maps and you can upload a map changing the current.
+(We need to add the image)
+
+## MIR
+
+On this page you can see 9 things:
+- the name of the MiR you are using
+- the level of the battery
+- the uptime
+- the status
+- the mode in which the MiR is
+- it's absolute position to the map 
+- the orientation
+- the linear and the angular velocity
