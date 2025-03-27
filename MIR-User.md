@@ -17,6 +17,7 @@ On the bottombar there are five buttons:
 - [Missions](##Missions)
 - [Maps](##Maps)
 - [MIR](##MIR)
+
 We will now analyse all of these components.
 
 ## Controller
