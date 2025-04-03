@@ -14,9 +14,16 @@ Missions are added to a queue and executed in a second moment (when the status o
 
 ## API 
 The MiR100 has an http API implemented and accessible via the wifi module.
-The API requires authentication using a bearer token that can be calculated from the user credential (WIP).
+The API requires authentication using a bearer token that can be calculated from the user credential.
 API calls allow us to control the MiR in every action it can do.
 In this specific moment, we still don't know how to run mission queued but only how to add them to the queue.
+
+### Basic API Auth
+The authorization to use the MiR robot is available using a basic HTTP token.
+The token is calculated with the `base64` encoding of the username and the password.
+
+    base64.encode("<username>:<password>");
+
 
 ## Controller
 A goal for our project is to add a joystick to control the robot in manual mode.
