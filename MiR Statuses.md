@@ -1,4 +1,4 @@
-The MiR can go in a status different everytime something happens.
+The MiR can go in a status different everytime something happens or a mission is running.
 
 ```mermaid
 ---

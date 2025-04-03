@@ -29,14 +29,27 @@ On this page you can see all the missions, add a missions to the missions queue 
 
 
 ![MiR Missions](Images/MiRMissions.jpg)
+(Update image)
 
 
-The mission card has three elements:
+The mission card has four elements:
 - the title
 - the mission id
+- the button to edit the mission
 - the button to add to the mission queue
 
 ![Mission Card](Images/MiRMissionCard.jpg)
+
+(Update image)
+
+### Editing a mission
+
+After you pressed the button to edit a misson you can add or modify a selected action.
+An action is a part of a mission that causes the target to do a selected action, such as moving from one point to another.
+
+The actions are divided in x sections:
+- 
+
 
 
 ## Maps
