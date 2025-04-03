@@ -45,12 +45,14 @@ On this page you can see the current map, a list of all the maps and you can upl
 
 ## MIR
 
-On this page you can see 9 things:
+This page is managed as a settings/status page.
+Here it's possible to manage:
 - the name of the MiR you are using
 - the level of the battery
 - the uptime
-- the [[status | MIR statuses]]
+- the [[MiR status | MIR statuses]]
 - the mode in which the MiR is
 - it's absolute position to the map 
 - the orientation
 - the linear and the angular velocity
+- The authentication with the possibility to add the username and the password
