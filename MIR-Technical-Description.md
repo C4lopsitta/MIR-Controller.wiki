@@ -24,7 +24,7 @@ The token is calculated with the `base64` encoding of the username and the passw
 
     base64.encode("<username>:<password>");
 
-
+To add the username and password to authenticate yourself on the robot refer to [[this | MiR Application Docs#Manual Control]]
 ## Controller
 A goal for our project is to add a joystick to control the robot in manual mode.
 We know that to create the controller we need to implement a websocket,
