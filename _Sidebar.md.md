@@ -1,8 +1,8 @@
-[[MIR Application Docs | MiR Application Docs]]
+- [[MIR Application Docs | MiR Application Docs]]
 
-[[MIR Technical Description | MiR Technical Description]]
+- [[MIR Technical Description | MiR Technical Description]]
 
-[[MIR User | MiR User]]
+- [[MIR User | MiR User]]
 
-[[MiR Statuses | MiR Statuses]]
+- [[MiR Statuses | MiR Statuses]]
 
