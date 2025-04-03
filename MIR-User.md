@@ -49,7 +49,7 @@ On this page you can see 9 things:
 - the name of the MiR you are using
 - the level of the battery
 - the uptime
-- the status
+- the [[status | MIR statuses]]
 - the mode in which the MiR is
 - it's absolute position to the map 
 - the orientation
