@@ -1,5 +1,5 @@
 - [[Home | Home]]
-- [[Code | Code-docs]]
+- [[Code Docs | Code-docs]]
   - [[BotMap | BotMap]]
   - [[BatteryStatus | BatteryStatus]]
   - [[BotStatus | BotStatus]]
