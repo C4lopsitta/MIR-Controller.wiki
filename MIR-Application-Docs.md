@@ -1,6 +1,6 @@
 
 This app is built with the [Kotlin Multiplatform](https://kotlinlang.org/docs/multiplatform.html) and currently 
-targets *Android* and will have in the future an *iOS* build with desktop builds for *Linux*, *MacOS* and *Windows*.
+targets *Android* and will have an *iOS* build and desktop builds for *Linux*, *MacOS* and *Windows*.
 
 ## Dependencies:
 - JetBrains Compose
