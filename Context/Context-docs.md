@@ -1,4 +1,5 @@
 # Context
 This is the index of the context documentation of the MiR app.
 
-- [[User interaction | MIR-User]]
+- [[User interface | MIR-user-interface]]
+- [[User interaction | MiR-user-interaction]]

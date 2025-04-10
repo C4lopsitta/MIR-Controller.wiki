@@ -15,9 +15,6 @@
     - [[MiR statuses | MiR-Statuses]]
     - [[MiR technical description | MiR-Technical-Description]]
 - [[Context Docs | Context-docs]]
-  - [[MiR user interaction | MiR-User]]
-- [[MIR Application Docs | MiR Application Docs]]
-- [[MIR Technical Description | MiR Technical Description]]
-- [[MIR User | MiR User]]
-- [[MiR Statuses | MiR Statuses]]
+  - [[MiR user interface | MiR-user-interface]]
+  - [[MiR user interaction | MiR-user-interaction]]
 
