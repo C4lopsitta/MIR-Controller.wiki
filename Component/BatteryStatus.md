@@ -22,4 +22,4 @@ This method returns the correct image depending on the current value.
 
 ### Companion Object
 
-The class [[BatteryStatus|BatteryStatus]] comes with a companion object which 
+The class [[BatteryStatus|BatteryStatus]] comes with a companion object which with the method fromBatteryPercentage(percentage: Float): BatteryStatus given the battery percentage returns the correct [[BatteryStatus|BatteryStatus]] value.
