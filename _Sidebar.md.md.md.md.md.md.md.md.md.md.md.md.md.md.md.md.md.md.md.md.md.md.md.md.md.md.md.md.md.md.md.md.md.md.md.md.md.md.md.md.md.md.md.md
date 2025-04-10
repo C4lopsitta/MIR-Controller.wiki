@@ -1,5 +1,6 @@
 - [[Home | Home]]
 - [[Code Docs | Code-docs]]
+  - [[Code diagram | Code-diagram]]
 - [[Component Docs | Component-docs]]
   - [[BotMap | BotMap]]
   - [[BatteryStatus | BatteryStatus]]
