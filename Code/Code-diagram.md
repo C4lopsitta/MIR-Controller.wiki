@@ -66,7 +66,7 @@ classDef build fill:#ddd,stroke:#333,stroke-width:2px;
 ```
 
 ## File used:
-- [[MirApi|api/MirApi]]
-- [[Routes|definitions/Routes]]
-- [[BatteryStatus|enums/BatteryStatus]]
-- [[BotBadgeStatus|enums/BotBadgeStatus]]
+- [[MirApi|MirApi]]
+- [[Routes|Routes]]
+- [[BatteryStatus|BatteryStatus]]
+- [[BotBadgeStatus|BotBadgeStatus]]
