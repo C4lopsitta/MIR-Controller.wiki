@@ -2,11 +2,11 @@
 
 On the homepage you can see if the MiR100 is connected:
 
-![MiR Connected](../Images/MiRHomeConnected.jpg)
+![MiR Connected](../Images/mirConnected.jpg)
 
 Or if it is not connected: 
 
-![MiR is not connected](../Images/MiRHomeDisconnected.jpg)
+![MiR is not connected](../Images/mirDisconnected.jpg)
 
 On the bottom you can see the bottombar.
 
@@ -22,14 +22,12 @@ We will now analyse all of these components.
 
 ## Controller
 On this page you can control the MiR100 via a joystick on the app or you can use a physical joystick connect using bluetooth to the device you're using.
-(We need to add the image)
 
 ## Missions
 On this page you can see all the missions, add a missions to the missions queue and create a mission on the MiR.
 
 
-![MiR Missions](../Images/MiRMissions.jpg)
-(Update image)
+![MiR Missions](../Images/mirMissions.jpg)
 
 
 The mission card has four elements:
@@ -40,7 +38,6 @@ The mission card has four elements:
 
 ![Mission Card](../Images/MiRMissionCard.jpg)
 
-(Update image)
 
 ### Editing a mission
 
@@ -54,7 +51,7 @@ The actions are divided in x sections:
 
 ## Maps
 On this page you can see the current map, a list of all the maps and you can upload a map changing the current.
-(We need to add the image)
+![Maps](../Images/mirMaps.jpg)
 
 ## MIR
 
