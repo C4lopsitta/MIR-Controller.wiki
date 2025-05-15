@@ -1,0 +1,1 @@
+This object is an enumeration of the [[MiRStatuses|statuses]] of the MiR100.
